@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+      name="description"
+      content="JOMÉ Fine Dining offers exceptional cuisine and memorable dining experiences.">
+    <title>JOMÉ Fine Dining</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="frame">
+      <div class="nav-container">
+        <a class="mark" href="#home" aria-label="JOMÉ Fine Dining home"
+          ><span>JOMÉ</span><small>FINE DINING</small></a
+        >
+        <nav id="site-nav" aria-label="Main navigation">
+          <ul class="nav-links">
+            <li>
+              <a href="#home" aria-current="location" aria-label="Home"
+                ><svg class="nav-icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M3 11 12 4l9 7M5 10v10h14V10M10 20v-6h4v6" /></svg
+                ><span class="nav-text">Home</span></a
+              >
+            </li>
+            <li>
+              <a href="#about" aria-label="About"
+                ><svg class="nav-icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M12 11v6M12 7.5v.01" /></svg
+                ><span class="nav-text">About</span></a
+              >
+            </li>
+            <li>
+              <a href="#menu" aria-label="Menu"
+                ><svg class="nav-icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <path
+                    d="M5 3v5a3 3 0 0 0 6 0V3M8 3v18M19 21V3c-3 1-4 5-4 10h4"
+                  /></svg
+                ><span class="nav-text">Menu</span></a
+              >
+            </li>
+            <li>
+              <a href="#hours" aria-label="Opening Hours"
+                ><svg class="nav-icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M12 7v5l-3 2" /></svg
+                ><span class="nav-text"
+                  ><span class="nav-extra">Opening </span>Hours</span
+                ></a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <section id="home" class="hero" aria-labelledby="hero-title">
+        <div id="hero-dish" class="dish">
+          <img
+            class="photo is-active"
+            src="images/jome-salmon-cinematic.webp"
+            alt="Golden herb-crusted salmon and seasonal vegetables on dark ceramic"
+            width="1536"
+            height="864">
+          <img
+            class="photo"
+            src="images/jome-risotto-cinematic.webp"
+            alt="Creamy risotto with wild mushrooms and shaved truffle on dark ceramic"
+            width="1536"
+            height="864"
+            aria-hidden="true">
+          <img
+            class="photo"
+            src="images/jome-fondant-cinematic.webp"
+            alt="Chocolate fondant with a molten centre and a scoop of vanilla ice cream"
+            width="1536"
+            height="864"
+            aria-hidden="true">
+        </div>
+        <div class="frame hero-inner">
+          <div class="intro">
+            <p class="eyebrow">AN EXCEPTIONAL DINING EXPERIENCE</p>
+            <h1 id="hero-title">
+              Where Every<br>
+              Bite Feels <em>Special</em>
+            </h1>
+            <p class="lead">
+              Exceptional flavours, elegant surroundings and unforgettable
+              moments.
+            </p>
+            <a class="button" href="#menu"
+              >View Our Menu
+              <svg
+                aria-hidden="true"
+                width="18"
+                height="16"
+                viewBox="0 0 18 16"
+                fill="none"
+              >
+                <path
+                  d="M3 8h11m-4-4 4 4-4 4"
+                  stroke="currentColor"
+                  stroke-width="1.4"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                /></svg
+            ></a>
+          </div>
+          <div
+            class="tabs"
+            role="group"
+            aria-label="Choose a signature dish to feature"
+            hidden
+          >
+            <button type="button" aria-pressed="true" aria-controls="hero-dish">
+              <span aria-hidden="true">01</span> Herb Crusted Salmon
+            </button>
+            <button
+              type="button"
+              aria-pressed="false"
+              aria-controls="hero-dish"
+            >
+              <span aria-hidden="true">02</span> Truffle Mushroom Risotto
+            </button>
+            <button
+              type="button"
+              aria-pressed="false"
+              aria-controls="hero-dish"
+            >
+              <span aria-hidden="true">03</span> Belgian Chocolate Fondant
+            </button>
+          </div>
+        </div>
+      </section>
+      <section id="about" class="about" aria-labelledby="about-title">
+        <div class="interior" aria-hidden="true">
+          <img
+            src="images/jome-interior-cinematic.webp"
+            alt=""
+            width="1536"
+            height="864"
+            loading="lazy">
+        </div>
+        <div class="frame">
+          <div class="glass">
+            <p class="eyebrow">THE JOMÉ EXPERIENCE</p>
+            <h2 id="about-title">Our Story</h2>
+            <p>
+              At JOMÉ Fine Dining, we bring together carefully selected
+              ingredients, creative recipes and warm hospitality. Every dish is
+              crafted to make your dining experience truly special.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section id="menu" class="menu" aria-labelledby="menu-title">
+        <div class="frame">
+          <div class="menu-heading">
+            <p class="menu-kicker">THE ART OF FLAVOUR</p>
+            <h2 id="menu-title">Our Signature Dishes</h2>
+          </div>
+          <div
+            class="filters"
+            role="group"
+            aria-label="Filter dishes by category"
+            hidden
+          >
+            <button type="button" data-filter="all" aria-pressed="true">
+              <span class="filter-icon"
+                ><svg aria-hidden="true" viewBox="0 0 24 24">
+                  <circle cx="7" cy="7" r="3" />
+                  <circle cx="17" cy="7" r="3" />
+                  <circle cx="7" cy="17" r="3" />
+                  <circle cx="17" cy="17" r="3" /></svg></span
+              ><span>All</span>
+            </button>
+            <button type="button" data-filter="starters" aria-pressed="false">
+              <span class="filter-icon"
+                ><svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path
+                    d="M3 12h18a9 9 0 0 1-18 0ZM8 21h8M6 12c-1-3 2-5 4-3 0-4 6-4 6-1 3-1 4 2 2 4"
+                  /></svg></span
+              ><span>Starters</span>
+            </button>
+            <button type="button" data-filter="mains" aria-pressed="false">
+              <span class="filter-icon"
+                ><svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path
+                    d="M5 3v5a3 3 0 0 0 6 0V3M8 3v18M19 21V3c-3 1-4 5-4 10h4"
+                  /></svg></span
+              ><span>Mains</span>
+            </button>
+            <button type="button" data-filter="desserts" aria-pressed="false">
+              <span class="filter-icon"
+                ><svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M4 20V12l9-6c4 1 7 3 7 6v8ZM4 12h16M4 16h16" />
+                  <circle cx="13" cy="4" r="1.5" /></svg></span
+              ><span>Desserts</span>
+            </button>
+          </div>
+          <p class="filter-status" aria-live="polite"></p>
+          <div class="view-switch" role="group" aria-label="Menu view" hidden>
+            <button type="button" data-view="grid" aria-pressed="true">
+              Grid View
+            </button>
+            <button type="button" data-view="swipe" aria-pressed="false">
+              Swipe View
+            </button>
+          </div>
+          <div class="menu-grid">
+            <article class="menu-card" data-category="mains">
+              <div class="menu-card-media">
+                <img class="plate-salmon"
+                  src="images/jome-salmon-plate.webp"
+                  alt="Golden herb-crusted salmon and seasonal vegetables on dark ceramic"
+                  width="974"
+                  height="974"
+                  loading="lazy">
+              </div>
+              <div class="menu-card-content">
+                <p class="menu-number" aria-hidden="true">01</p>
+                <h3>Herb Crusted Salmon</h3>
+                <p class="menu-description">
+                  Tender salmon served with seasonal vegetables and a delicate
+                  lemon butter sauce.
+                </p>
+                <p class="menu-price"><span>PKR</span> <span>3,450</span></p>
+              </div>
+            </article>
+            <article class="menu-card" data-category="mains">
+              <div class="menu-card-media">
+                <img class="plate-risotto"
+                  src="images/jome-risotto-plate.webp"
+                  alt="Creamy risotto with wild mushrooms and shaved truffle on dark ceramic"
+                  width="858"
+                  height="858"
+                  loading="lazy">
+              </div>
+              <div class="menu-card-content">
+                <p class="menu-number" aria-hidden="true">02</p>
+                <h3>Truffle Mushroom Risotto</h3>
+                <p class="menu-description">
+                  Creamy Arborio rice with wild mushrooms, parmesan and aromatic
+                  truffle oil.
+                </p>
+                <p class="menu-price"><span>PKR</span> <span>2,650</span></p>
+              </div>
+            </article>
+            <article class="menu-card" data-category="desserts">
+              <div class="menu-card-media">
+                <img class="plate-fondant"
+                  src="images/jome-fondant-plate.webp"
+                  alt="Chocolate fondant with a molten centre and a scoop of vanilla ice cream"
+                  width="886"
+                  height="886"
+                  loading="lazy">
+              </div>
+              <div class="menu-card-content">
+                <p class="menu-number" aria-hidden="true">03</p>
+                <h3>Belgian Chocolate Fondant</h3>
+                <p class="menu-description">
+                  Rich chocolate cake with a warm molten centre, served with
+                  vanilla ice cream.
+                </p>
+                <p class="menu-price"><span>PKR</span> <span>1,450</span></p>
+              </div>
+            </article>
+            <article class="menu-card" data-category="mains">
+              <div class="menu-card-media">
+                <img class="plate-steak"
+                  src="images/jome-steak-plate.webp"
+                  alt="Grilled steak topped with rosemary, served with roasted vegetables and peppercorn sauce"
+                  width="976"
+                  height="976"
+                  loading="lazy">
+              </div>
+              <div class="menu-card-content">
+                <p class="menu-number" aria-hidden="true">04</p>
+                <h3>Rosemary Grilled Steak</h3>
+                <p class="menu-description">
+                  Juicy grilled beef steak infused with rosemary, served with
+                  roasted vegetables and a rich peppercorn sauce.
+                </p>
+                <p class="menu-price"><span>PKR</span> <span>4,250</span></p>
+              </div>
+            </article>
+            <article class="menu-card" data-category="mains">
+              <div class="menu-card-media">
+                <img class="plate-chicken"
+                  src="images/jome-chicken-plate.webp"
+                  alt="Pan-seared chicken in cream sauce with spinach and sun-dried tomatoes"
+                  width="964"
+                  height="964"
+                  loading="lazy">
+              </div>
+              <div class="menu-card-content">
+                <p class="menu-number" aria-hidden="true">05</p>
+                <h3>Creamy Tuscan Chicken</h3>
+                <p class="menu-description">
+                  Pan-seared chicken in a creamy sauce with spinach and
+                  sun-dried tomatoes.
+                </p>
+                <p class="menu-price"><span>PKR</span> <span>2,850</span></p>
+              </div>
+            </article>
+            <article class="menu-card" data-category="desserts">
+              <div class="menu-card-media">
+                <img class="plate-panna-cotta"
+                  src="images/jome-panna-cotta-plate.webp"
+                  alt="Vanilla bean panna cotta topped with fresh berries and mint"
+                  width="888"
+                  height="888"
+                  loading="lazy">
+              </div>
+              <div class="menu-card-content">
+                <p class="menu-number" aria-hidden="true">06</p>
+                <h3>Vanilla Bean Panna Cotta</h3>
+                <p class="menu-description">
+                  Silky vanilla cream dessert finished with fresh berries.
+                </p>
+                <p class="menu-price"><span>PKR</span> <span>1,250</span></p>
+              </div>
+            </article>
+            <article class="menu-card" data-category="starters">
+              <div class="menu-card-media">
+                <img class="plate-bruschetta plate-inset"
+                  src="images/wild_mushroom_bruschetta_transparent.png"
+                  alt="Toasted bread topped with wild mushrooms, parmesan shavings and fresh herbs on a dark plate"
+                  width="800"
+                  height="800"
+                  loading="lazy">
+              </div>
+              <div class="menu-card-content">
+                <p class="menu-number" aria-hidden="true">07</p>
+                <h3>Wild Mushroom Bruschetta</h3>
+                <p class="menu-description">
+                  Toasted artisan bread topped with sautéed wild mushrooms,
+                  fresh herbs and parmesan.
+                </p>
+                <p class="menu-price"><span>PKR</span> <span>950</span></p>
+              </div>
+            </article>
+            <article class="menu-card" data-category="starters">
+              <div class="menu-card-media">
+                <img class="plate-pumpkin plate-inset"
+                  src="images/creamy_pumpkin_soup_transparent.png"
+                  alt="Pumpkin soup with a swirl of cream, toasted pumpkin seeds and herbs in a dark ceramic bowl"
+                  width="800"
+                  height="800"
+                  loading="lazy">
+              </div>
+              <div class="menu-card-content">
+                <p class="menu-number" aria-hidden="true">08</p>
+                <h3>Creamy Pumpkin Soup</h3>
+                <p class="menu-description">
+                  Silky roasted pumpkin soup finished with cream and toasted
+                  pumpkin seeds.
+                </p>
+                <p class="menu-price"><span>PKR</span> <span>850</span></p>
+              </div>
+            </article>
+          </div>
+          <div class="dish-pager" hidden>
+            <div
+              class="dish-numbers"
+              role="group"
+              aria-label="Choose a dish"
+            ></div>
+            <div class="dish-progress" aria-hidden="true"><span></span></div>
+            <p class="dish-status" aria-live="polite"></p>
+          </div>
+        </div>
+      </section>
+      <section id="hours" class="hours" aria-labelledby="hours-title">
+        <div class="interior" aria-hidden="true">
+          <img
+            src="images/jome-interior-cinematic.webp"
+            alt=""
+            width="1536"
+            height="864"
+            loading="lazy">
+        </div>
+        <div class="frame">
+          <div class="glass">
+            <p class="eyebrow">PLAN YOUR VISIT</p>
+            <h2 id="hours-title">Opening Hours</h2>
+            <dl>
+              <div>
+                <dt>
+                  <span class="day-full">Monday to Thursday</span
+                  ><span class="day-short" aria-hidden="true">Mon – Thu</span>
+                </dt>
+                <dd>12 PM – 10 PM</dd>
+              </div>
+              <div>
+                <dt>
+                  <span class="day-full">Friday to Saturday</span
+                  ><span class="day-short" aria-hidden="true">Fri – Sat</span>
+                </dt>
+                <dd>12 PM – 11 PM</dd>
+              </div>
+              <div>
+                <dt>
+                  <span class="day-full">Sunday</span
+                  ><span class="day-short" aria-hidden="true">Sun</span>
+                </dt>
+                <dd>1 PM – 10 PM</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="frame">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a class="mark" href="#home" aria-label="JOMÉ Fine Dining home"
+              ><span>JOMÉ</span><small>FINE DINING</small></a
+            >
+            <p><em>Where Every Bite Feels Special</em></p>
+          </div>
+          <nav aria-label="Footer navigation">
+            <h2>Quick Links</h2>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#menu">Menu</a></li>
+              <li><a href="#hours">Opening Hours</a></li>
+            </ul>
+          </nav>
+          <div>
+            <h2>Contact</h2>
+            <address>
+              <a href="tel:+923000000000"
+                ><svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path
+                    d="M6 3h3l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v3a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3Z"
+                  /></svg
+                ><span>+92&nbsp;300&nbsp;000&nbsp;0000</span></a
+              >
+              <a href="mailto:hello@jome.example"
+                ><svg aria-hidden="true" viewBox="0 0 24 24">
+                  <rect x="3" y="5" width="18" height="14" rx="2" />
+                  <path d="m4 7 8 6 8-6" /></svg
+                ><span>hello@jome.example</span></a
+              >
+              <p>
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11Z" />
+                  <circle cx="12" cy="10" r="2.5" /></svg
+                ><span
+                  >The Golden Courtyard, Islamabad, Pakistan — fictional
+                  location</span
+                >
+              </p>
+            </address>
+            <p class="demo-note">Demonstration contact details only.</p>
+          </div>
+          <div class="footer-hours">
+            <h2>Opening Hours</h2>
+            <dl>
+              <div>
+                <dt>
+                  <span class="day-full">Monday – Thursday</span
+                  ><span class="day-short" aria-hidden="true">Mon – Thu</span>
+                </dt>
+                <dd>12 PM – 10 PM</dd>
+              </div>
+              <div>
+                <dt>
+                  <span class="day-full">Friday – Saturday</span
+                  ><span class="day-short" aria-hidden="true">Fri – Sat</span>
+                </dt>
+                <dd>12 PM – 11 PM</dd>
+              </div>
+              <div>
+                <dt>
+                  <span class="day-full">Sunday</span
+                  ><span class="day-short" aria-hidden="true">Sun</span>
+                </dt>
+                <dd>1 PM – 10 PM</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+        <p class="legal">© 2026 JOMÉ Fine Dining. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
